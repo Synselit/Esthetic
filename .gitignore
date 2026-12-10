@@ -1,0 +1,41 @@
+# Generated site and temporary build files
+/dist/
+/.dist-build.lock
+
+# Local configuration and IDE files
+.env
+.env.*
+.envrc
+/.direnv/
+*.local.*
+*.local
+/.idea/
+/.vscode/
+/.codex/
+/.agents/
+/vendor/
+/node_modules/
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Credentials, private keys and local data
+/.aws/
+/.ssh/
+/secrets/
+/local/
+.auth.json
+auth.json
+credentials.json
+.netrc
+.git-credentials
+.npmrc
+.htpasswd
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.sqlite3
+*.sqlite*
